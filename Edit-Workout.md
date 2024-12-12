@@ -1,1 +1,2 @@
 ![image](https://github.com/user-attachments/assets/b36103f7-f5b1-46fc-9e20-fd0fb916b798)
+The Edit Workout Page allows users to modify the workout they have created. If the users created a workout with 4 sets but they wish to modify it, they can do it through the Edit Workout Page. Once they click the edit workout button, the modified workout will appear on the View Workout Page. 
