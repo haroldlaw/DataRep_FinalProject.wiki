@@ -1,1 +1,2 @@
 ![image](https://github.com/user-attachments/assets/24c70e9a-eba0-40b4-a8d7-3d47a5817e5a)
+The Create Workout Page allows users to create their workout. They can enter the title of the workout, choose how many sets they want to perform on each workout and decide how many reps to do for the workout.
