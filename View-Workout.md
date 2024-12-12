@@ -18,6 +18,7 @@ You will be redirected to the Edit Workout Page where you can update the details
 After saving the changes, you’ll be redirected back to the View Workout Page, where the updated workout will be displayed.
 
 To delete a workout:
+
 Click the "Delete" button.
 
 Once confirmed, the workout will be permanently removed from your list.
