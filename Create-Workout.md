@@ -1,2 +1,14 @@
 ![image](https://github.com/user-attachments/assets/24c70e9a-eba0-40b4-a8d7-3d47a5817e5a)
-The Create Workout Page allows users to create their workout. They can enter the title of the workout, choose how many sets they want to perform on each workout and decide how many reps to do for the workout. After creating one workout, the page will refresh itself so that the users can enter the next workout they wish to create.
+The Create Workout Page is where users can design their personalized workout routines. This guide explains how to use the page effectively to create and manage your workouts.
+
+The Create Workout Page allows users to:
+
+Add the title of a workout.
+
+Specify the number of sets for the workout.
+
+Specify the number of reps for each set.
+
+Add the workout to their personalized workout plan.
+
+After creating one workout, the page will refresh to allow users to add more workouts conveniently.
