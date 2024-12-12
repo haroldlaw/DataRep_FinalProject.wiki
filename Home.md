@@ -5,7 +5,5 @@ The Home Page provides an introduction to the website, outlines its purpose, and
 The navigation bar is located at the top of the home page which allows you to move between different sections of the website:
 
 Home: Returns you to the Home Page.
-
 Create Workout: Redirects you to the page where you can design a personalized workout plan tailored to your fitness goals.
-
 View Workout: Opens your existing workout plans for easy reference and updates.
